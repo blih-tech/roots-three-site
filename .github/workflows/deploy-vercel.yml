@@ -43,7 +43,10 @@ jobs:
           assert parser.links <= parser.ids, f'Missing targets: {parser.links - parser.ids}'
           assert {'home', 'about', 'businesses', 'partners', 'contact'} <= parser.ids
           import re
-          for name in ('index.html', 'styles.css'):
+          guidelines = Site()
+          guidelines.feed(Path('brand-guidelines.html').read_text())
+          assert guidelines.links <= guidelines.ids, f'Missing guideline targets: {guidelines.links - guidelines.ids}'
+          for name in ('index.html', 'brand-guidelines.html', 'styles.css'):
               content = Path(name).read_text()
               for asset in re.findall(r'assets/[a-zA-Z0-9_.-]+', content):
                   assert Path(asset).is_file(), f'Missing asset: {asset}'
@@ -78,7 +81,7 @@ jobs:
               'name': 'roots-three-site',
               'project': os.environ['VERCEL_PROJECT_ID'],
               'target': 'production',
-              'files': [{'file': str(p), 'data': base64.b64encode(p.read_bytes()).decode(), 'encoding': 'base64'} for p in [Path('index.html'), Path('styles.css'), Path('site.js'), *sorted(Path('assets').glob('*'))] if p.is_file()],
+              'files': [{'file': str(p), 'data': base64.b64encode(p.read_bytes()).decode(), 'encoding': 'base64'} for p in [Path('index.html'), Path('brand-guidelines.html'), Path('styles.css'), Path('site.js'), Path('roots-three-brand-manual.pdf'), Path('public/roots-three-brand-manual.pdf'), *sorted(Path('assets').glob('*'))] if p.is_file()],
               'projectSettings': {'framework': None, 'buildCommand': None, 'outputDirectory': None},
               'meta': {'githubCommitSha': os.environ['GITHUB_SHA']}
           })
