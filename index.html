@@ -27,6 +27,81 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
 .essence-active main{padding-inline:0}.essence-panel{max-width:none;padding-top:0}.essence{position:relative;isolation:isolate;min-height:calc(100dvh - var(--head));background:var(--navy);color:white;padding:clamp(36px,4vw,68px);overflow:hidden}.essence>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;z-index:-2}.essence:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060b39 8%,#060b39f5 38%,#060b39d9 60%,#060b3920);z-index:-1}.essence-copy{max-width:min(68%,740px)}.essence h1{font-size:clamp(34px,3.6vw,62px);line-height:1.1;margin-bottom:42px;letter-spacing:-.035em}.essence p{font-size:clamp(15px,1.15vw,19px);line-height:1.65;margin:0 0 18px}.essence h2{font-size:clamp(25px,2.3vw,40px);margin:50px 0 16px}.essence-link{display:inline-block;margin-top:24px;border-bottom:1px solid currentColor;padding-bottom:4px}.essence-active .footer{margin-inline:var(--gutter)}
 @media(max-width:950px){:root{--head:114px;--side:215px}.essence-copy{max-width:85%}}
 @media(max-width:680px){:root{--head:110px;--side:0px}.portal-hero{min-height:340px;padding:45px 20px}.portal-hero h1{font-size:clamp(38px,9vw,58px)}.portal-hero p{margin-top:18px}.essence{padding:32px 22px}.essence-copy{max-width:100%}.essence:before{background:#060b39e8}.essence h1{margin-bottom:24px}.essence h2{margin-top:32px}}
+
+/* Standalone top-level destinations keep the guideline sidebar out of the layout. */
+body.standalone-active .layout{display:block;min-height:calc(100dvh - var(--head))}
+body.standalone-active .sidebar,body.standalone-active .menu{display:none!important}
+body.standalone-active main{padding:0 0 52px}
+body.standalone-active .footer{margin-inline:clamp(24px,5.3vw,100px)}
+.standalone{max-width:none;margin:0;padding:0!important}
+.page-inner{width:100%;max-width:1760px;margin:0 auto;padding:clamp(36px,4.5vw,80px) clamp(24px,5.3vw,100px)}
+.page-inner h1{font-size:clamp(42px,4vw,72px);font-weight:400;letter-spacing:-.045em}
+.page-inner h2{font-weight:400}
+.page-intro{max-width:800px}
+.framework-hero{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(340px,34vw,620px);background:var(--navy);color:white;align-items:stretch}
+.framework-hero>div{padding:clamp(32px,6vw,100px);align-self:center}
+.framework-hero .eyebrow{color:#ffb49a}
+.framework-hero p{margin-top:24px;max-width:47ch;font-size:clamp(16px,1.35vw,22px);line-height:1.65}
+.framework-hero>img{width:100%;height:100%;max-height:620px;object-fit:cover}
+.principle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:44px 0 70px}
+.principle-grid article{background:#f1f1f1;border-radius:24px;padding:clamp(22px,3vw,48px)}
+.principle-grid article>span{display:block;color:#b23813;font-size:14px;font-weight:600;margin-bottom:40px}
+.principle-grid h3{font-size:clamp(23px,2.5vw,40px);font-weight:400}
+.principle-grid p{margin-top:16px;color:#585d63}
+.feature-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,80px);align-items:center}
+.feature-split>img{width:100%;border-radius:24px}
+.feature-split .action{margin-top:24px}
+.media-about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,3vw,64px);align-items:start}
+.about-copy>p{font-size:clamp(15px,1.1vw,18px);line-height:1.8;margin:24px 0}
+.about-copy h2{margin:clamp(36px,6vw,96px) 0 25px;font-size:clamp(28px,3.3vw,56px)}
+.about-copy h2 span{font-size:.48em;white-space:normal}
+.about-note{padding:clamp(22px,3vw,42px);background:#eee;border-radius:24px;line-height:1.75}
+.media-portrait{position:relative;isolation:isolate;min-height:clamp(380px,43vw,760px);overflow:hidden;border-radius:24px;display:flex;align-items:flex-end;background:var(--navy);color:white}
+.media-portrait>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.media-portrait:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#060b39f5,transparent 85%)}
+.media-portrait>div{padding:clamp(26px,4vw,65px);width:100%}
+.media-portrait>div img{width:160px;margin-bottom:28px}
+.media-portrait strong{display:block;font-size:clamp(35px,4vw,68px);line-height:1;letter-spacing:-.05em;font-weight:500}
+.media-portrait small{display:block;margin-top:18px;color:#fff}
+.media-partners{margin-top:clamp(48px,7vw,110px)}
+.partner-names{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;margin-top:28px;border:1px solid #ddd}
+.partner-names span{display:grid;place-items:center;background:white;min-height:94px;font-size:clamp(18px,2vw,32px);font-weight:600}
+.gallery-hero{width:100%;background:var(--navy);overflow:hidden}
+.gallery-image{position:relative;border:0;padding:0;background:#eee;display:block;width:100%;overflow:hidden;color:white}
+.gallery-hero .gallery-image{background:var(--navy)}
+.gallery-hero img{width:100%;height:auto;max-height:calc(100svh - var(--head));min-height:0;object-fit:contain;display:block}
+.gallery-heading{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:36px}
+.gallery-heading p{max-width:44ch;color:#585d63;line-height:1.65}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px) 24px}
+.gallery-grid .gallery-image{border-radius:22px}
+.gallery-grid img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.gallery-image:hover img{transform:scale(1.035)}
+.gallery-dialog{width:min(94vw,1400px);max-width:none;max-height:94dvh;padding:14px;background:#101820;color:white;border:0;border-radius:16px;overflow:auto}
+.gallery-dialog::backdrop{background:#000d;backdrop-filter:blur(8px)}
+.gallery-dialog>img{width:auto;max-width:100%;max-height:80dvh;margin:auto;object-fit:contain}
+.gallery-dialog p{padding:12px 8px 0}
+.gallery-close{position:sticky;top:0;margin:0 0 8px auto;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff55;background:#101820;color:white;font-size:28px;z-index:2}
+.download-banner{background:var(--navy);color:white;position:relative;isolation:isolate;overflow:hidden}
+.download-banner:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#060b39 10%,#060b39dd 50%,#060b3920),url("assets/pattern.webp") right center/cover no-repeat}
+.download-banner p{font-size:clamp(16px,1.4vw,22px);margin-top:18px}
+.download-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:30px 0 56px}
+.download-card{display:block;border-radius:20px;border:1px solid #ddd;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.download-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px #060b3914}
+.download-preview{height:clamp(130px,17vw,250px);background:#eee;display:grid;place-items:center;overflow:hidden}
+.download-preview img{width:100%;height:100%;object-fit:contain}
+.download-preview.light-logo img,.download-preview.dark-logo img{width:70%;height:auto}
+.download-preview.dark-logo{background:var(--navy)}
+.download-label{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px}
+.download-label small{display:block;color:#585d63;margin-top:4px}
+.download-label>span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:white;font-size:22px;flex:none}
+.download-inner .manual-box{margin:0}
+@keyframes portal-enter{from{opacity:0;filter:blur(9px);transform:translateY(14px)}to{opacity:1;filter:blur(0);transform:translateY(0)}}
+@keyframes portal-exit{from{opacity:1;filter:blur(0)}to{opacity:0;filter:blur(5px)}}
+.panel.route-enter,.portal-hero.route-enter{animation:portal-enter .48s cubic-bezier(.2,.75,.2,1) both}
+@media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation:portal-exit .18s ease-out both}::view-transition-new(root){animation:portal-enter .42s cubic-bezier(.2,.75,.2,1) both}::view-transition-group(root){animation-duration:.42s}}
+@media(max-width:950px){.media-about{gap:24px}.principle-grid{gap:12px}.download-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.framework-hero,.media-about,.feature-split,.principle-grid,.gallery-grid{grid-template-columns:1fr}.framework-hero>img{max-height:260px}.gallery-heading{display:block}.gallery-heading p{margin-top:16px}.gallery-hero img{max-height:none}.media-portrait{min-height:380px}.partner-names{grid-template-columns:repeat(2,1fr)}.download-grid{gap:12px}.download-label{padding:12px;gap:6px;font-size:13px}.download-label>span{width:28px;height:28px;font-size:16px}.principle-grid article>span{margin-bottom:20px}body.standalone-active .header{grid-template-columns:1fr minmax(100px,155px)}}
+@media(prefers-reduced-motion:reduce){.panel.route-enter,.portal-hero.route-enter{animation:none}.gallery-grid img,.download-card{transition:none}}
 </style>
 </head>
 <body>
@@ -34,7 +109,7 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
 <header class="header">
 <a class="brand" href="#manual" aria-label="Roots Three brand guidelines"><img src="assets/logo-dark.svg" alt="Roots Three"></a>
 <nav class="top-nav" aria-label="Brand portal">
-<a href="#manual" data-top="guideline">Guideline</a><a href="#framework" data-top="framework">Brand framework</a><a href="#media-kit" data-top="media-kit">Media Kit</a><a href="#visual-application" data-top="gallery">Gallery</a><a href="#downloads" data-top="downloads">Downloads</a>
+<a href="#manual" data-top="guideline">Guideline</a><a href="#framework" data-top="framework">Brand framework</a><a href="#media-kit" data-top="media-kit">Media Kit</a><a href="#gallery" data-top="gallery">Gallery</a><a href="#downloads" data-top="downloads">Downloads</a>
 </nav>
 <div class="search" role="search"><input id="search" type="search" placeholder="Search..." aria-label="Search brand guidelines" aria-controls="search-results" autocomplete="off"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><div id="search-results" class="search-results" hidden></div></div>
 <button class="menu" type="button" aria-label="Toggle guideline navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
@@ -73,10 +148,11 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
 <h2>Our principles.</h2><p>Structural strength, reliability, collaboration and a long-term approach to growth.</p>
 <a class="essence-link" href="#framework">Explore the design framework ↗</a></div></div>
 </section>
-<section class="panel" id="framework" data-section data-title="Brand framework" data-top-group="framework">
-<div class="panel-heading"><span class="eyebrow">01 / The design framework</span><h1>The design system.</h1><p class="intro">A foundational framework for designers and channel teams, built to support consistency across Roots Three touchpoints.</p></div>
-<div class="rule-list"><article><h3>Consistency</h3><p>Maintain a coherent identity across digital campaigns, corporate documents, physical signage and partner collateral.</p></article><article><h3>Grid and color</h3><p>Use structured layouts, visual rhythm and a disciplined color framework to make content clear and easy to navigate.</p></article><article><h3>Restraint</h3><p>Remove non-essential elements and preserve focus, structural clarity and purposeful simplicity.</p></article></div>
-<div class="section-copy"><figure class="artwork"><img src="assets/pattern.webp" alt="Roots Three brand pattern artwork" loading="lazy"></figure></div>
+<section class="panel standalone framework-page" id="framework" data-section data-title="Brand framework" data-top-group="framework">
+<div class="framework-hero"><div><span class="eyebrow">Roots Three® / The design framework</span><h1>Built on a strong foundation.</h1><p>Our design system connects structural strength, innovation and purposeful simplicity across every Roots Three touchpoint.</p></div><img src="assets/pattern.webp" alt="Roots Three graphic pattern" loading="lazy"></div>
+<div class="page-inner"><div class="page-intro"><span class="eyebrow">The design system</span><h2>One identity.<br>Every expression.</h2><p class="intro">A foundational framework for designers and channel teams, supporting visual and verbal consistency across digital campaigns, corporate documents, signage and partner collateral.</p></div>
+<div class="principle-grid"><article><span>01</span><h3>Consistency</h3><p>Maintain a coherent identity across communication channels and markets.</p></article><article><span>02</span><h3>Grid &amp; color</h3><p>Use structured layouts, visual rhythm and a disciplined color framework to make content clear and easy to navigate.</p></article><article><span>03</span><h3>Restraint</h3><p>Remove non-essential elements and preserve focus, structural clarity and purposeful simplicity.</p></article></div>
+<div class="feature-split"><img src="assets/orange.webp" alt="Roots Three expressive orange artwork" loading="lazy"><div><span class="eyebrow">The visual language</span><h2>Energy meets structure.</h2><p class="intro">Our corporate navy communicates stability, while red-orange brings momentum. Geometric patterns and carefully considered typography unify the system.</p><a href="#color" class="action primary">Explore the color system ↗</a></div></div></div>
 </section>
 <section class="panel" id="logo" data-section data-title="Logo and logotype" data-top-group="guideline">
 <div class="panel-heading"><span class="eyebrow">02 / The logotype</span><h1>Our logo.</h1><p class="intro">The structural three-pillar logotype expresses strength and stability. Use the existing brand artwork without altering its proportions, orientation or colors.</p></div>
@@ -113,7 +189,7 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
 <div class="specimen ethiopic"><h3>Noto Sans Ethiopic</h3><p>Amharic · Sans serif</p><div class="sample" lang="am">ሀሁሂሃሄህ</div><div class="alphabet" lang="am">ለሉሊላሌልሎ ሐሑሒሓሔሕሖ</div></div>
 <div class="specimen serif-ethiopic"><h3>Noto Serif Ethiopic</h3><p>Amharic · Serif</p><div class="sample" lang="am">ሀሁሂሃሄህ</div><div class="alphabet" lang="am">፩፪፫፬፭፮፯፰፱</div></div>
 </section>
-<section class="panel" id="visual-application" data-section data-title="Visual application and gallery" data-top-group="gallery">
+<section class="panel" id="visual-application" data-section data-title="Visual application" data-top-group="guideline">
 <div class="panel-heading"><span class="eyebrow">05 / Brand in action</span><h1>Visual application.</h1><p class="intro">Explore Roots Three campaign concepts, automotive imagery and digital brand touchpoints.</p></div>
 <div class="media-stack">
 <figure class="artwork"><img src="assets/social-campaigns.webp" alt="Roots Three automotive, electric charging and tyre advertising concepts" loading="lazy"><figcaption><strong>Automotive &amp; mobility campaigns</strong><span>Campaign design</span></figcaption></figure>
@@ -133,20 +209,30 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
 <div class="media-stack"><figure class="artwork"><img src="assets/pattern.webp" alt="Roots Three pattern artwork" loading="lazy"><figcaption><strong>Brand pattern</strong></figcaption></figure><figure class="artwork"><img src="assets/orange.webp" alt="Roots Three orange brand artwork" loading="lazy"><figcaption><strong>Expressive brand imagery</strong></figcaption></figure></div>
 <div class="rule-list"><article><h3>Primary pattern</h3><p>Concentric circle line-art for structural backgrounds, stationery watermarks and subtle corporate framing. Keep it monochromatic and legible.</p></article><article><h3>Secondary pattern</h3><p>Dimensional orange waves for high-visibility marketing, hero banners, events and premium packaging highlights.</p></article></div>
 </section>
-<section class="panel" id="media-kit" data-section data-title="Media kit and artwork" data-top-group="media-kit">
-<div class="panel-heading"><span class="eyebrow">Brand resources</span><h1>Media kit.</h1><p class="intro">Access existing Roots Three logo artwork and visual references. Campaign and stationery images are design concepts, not editable production files.</p></div>
+<section class="panel standalone media-page" id="media-kit" data-section data-title="Media kit and artwork" data-top-group="media-kit">
+<div class="page-inner media-inner"><div class="media-about"><div class="about-copy"><span class="eyebrow">Roots Three® / Media kit</span><h1>About</h1><p>Roots Three is a diversified Ethiopian holding platform, bringing local expertise and international partnerships together. Its focus is on mobility, automotive distribution and long-term growth.</p><p>As a member of HSA Group, Roots Three brings together international backing and Ethiopian expertise. Its approach is grounded in structural strength, reliability, collaboration and a long-term perspective.</p><p>From vehicle distribution and transport solutions to automotive services, Roots Three connects global standards with local execution.</p><h2>Our foundation <span>(Purpose &amp; direction)</span></h2><div class="about-note">Connect global standards with local expertise to support lasting industrial and mobility platforms in Ethiopia. Build on a strong foundation while expanding into new opportunities through collaboration and purposeful innovation.</div></div><div class="media-portrait"><img src="assets/cars.webp" alt="Vehicles outside a modern automotive showroom" loading="lazy"><div><img src="assets/logo-dark.svg" alt="Roots Three"><strong>Global strength.<br>Local roots.</strong><small>A member of HSA Group · Ethiopia</small></div></div></div>
+<div class="media-partners"><span class="eyebrow">Our portfolio</span><h2>Stronger together.</h2><p class="intro">International partnerships. Local expertise.</p><div class="partner-names"><span>SOUEAST</span><span>Hankook</span><span>Michelin</span><span>Giti</span><span>Laufenn</span><span>One Stop</span></div></div>
+<div class="section-copy"><span class="eyebrow">Brand resources</span><h2>Logo artwork.</h2><p class="intro">Download the available Roots Three logo variants and visual references.</p></div>
 <div class="logo-grid"><figure><div class="logo-tile"><img src="assets/logo-light.svg" alt="Dark Roots Three logotype"></div><figcaption><strong>Light background logo</strong><a href="assets/logo-light.svg" download>SVG ↓</a></figcaption></figure><figure><div class="logo-tile dark"><img src="assets/logo-dark.svg" alt="White Roots Three logotype"></div><figcaption><strong>Dark background logo</strong><a href="assets/logo-dark.svg" download>SVG ↓</a></figcaption></figure></div>
-<div class="section-copy"><h2>Visual references</h2></div>
-<div class="asset-grid"><figure class="artwork"><img src="assets/social-campaigns.webp" alt="Campaign concepts" loading="lazy"><figcaption><strong>Campaigns</strong><a href="assets/social-campaigns.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/social-profile.webp" alt="Social profile concept" loading="lazy"><figcaption><strong>Social identity</strong><a href="assets/social-profile.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/stationery.webp" alt="Stationery concept" loading="lazy"><figcaption><strong>Stationery</strong><a href="assets/stationery.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/usb-accessories.webp" alt="Accessory design concept" loading="lazy"><figcaption><strong>Accessories</strong><a href="assets/usb-accessories.webp" download>WEBP ↓</a></figcaption></figure></div>
+<div class="section-copy"><h2>Visual references.</h2><p class="intro">Campaign and stationery images are design concepts, not editable production files.</p></div>
+<div class="asset-grid"><figure class="artwork"><img src="assets/social-campaigns.webp" alt="Campaign concepts" loading="lazy"><figcaption><strong>Campaigns</strong><a href="assets/social-campaigns.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/social-profile.webp" alt="Social profile concept" loading="lazy"><figcaption><strong>Social identity</strong><a href="assets/social-profile.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/stationery.webp" alt="Stationery concept" loading="lazy"><figcaption><strong>Stationery</strong><a href="assets/stationery.webp" download>WEBP ↓</a></figcaption></figure><figure class="artwork"><img src="assets/usb-accessories.webp" alt="Accessory design concept" loading="lazy"><figcaption><strong>Accessories</strong><a href="assets/usb-accessories.webp" download>WEBP ↓</a></figcaption></figure></div></div>
 </section>
-<section class="panel" id="downloads" data-section data-title="Downloads and original brand manual PDF" data-top-group="downloads">
-<div class="panel-heading"><span class="eyebrow">Brand resources</span><h1>Downloads.</h1><p class="intro">Download existing brand artwork or consult the original brand manual for detailed specifications and complete visual examples.</p></div>
-<div class="action-row"><a class="action primary" href="assets/logo-light.svg" download>Dark logotype · SVG ↓</a><a class="action" href="assets/logo-dark.svg" download>White logotype · SVG ↓</a><a class="action" href="#media-kit">All media assets ↗</a></div>
-<div class="manual-box"><h2>Brand manual 2026.</h2><p id="pdf-status" class="status" role="status">Checking the original PDF…</p><div class="action-row"><a id="pdf-open" class="action primary" target="_blank" rel="noopener" hidden>Open PDF ↗</a><a id="pdf-download" class="action" download="roots-three-brand-manual.pdf" hidden>Download PDF ↓</a><button id="pdf-toggle" type="button" class="action" aria-expanded="false" aria-controls="pdf-viewer" hidden>View PDF here</button></div><label for="local-pdf">Choose a local copy of the manual</label><br><input class="local-file" id="local-pdf" type="file" accept="application/pdf,.pdf"><iframe id="pdf-viewer" class="viewer" title="Roots Three original brand manual" hidden></iframe><p class="status">If your device does not support embedded PDFs, use Open PDF.</p></div>
+<section class="panel standalone gallery-page" id="gallery" data-section data-title="Gallery — campaign and brand photography" data-top-group="gallery">
+<div class="gallery-hero"><button class="gallery-image" type="button" data-gallery-image="assets/social-campaigns.webp" data-gallery-title="Roots Three automotive and mobility campaigns" aria-label="Enlarge automotive and mobility campaign artwork"><img src="assets/social-campaigns.webp" alt="Roots Three automotive, electric charging and tyre campaign artwork" loading="lazy"></button></div>
+<div class="page-inner"><div class="gallery-heading"><div><span class="eyebrow">Roots Three® / Gallery</span><h1>Our brand in motion.</h1></div><p>Explore the imagery, campaign concepts and corporate touchpoints that bring our identity to life.</p></div><div class="gallery-grid">
+<figure><button class="gallery-image" type="button" data-gallery-image="assets/cars.webp" data-gallery-title="Automotive showroom" aria-label="Enlarge Automotive showroom"><img src="assets/cars.webp" alt="Automotive showroom" loading="lazy"></button><figcaption><strong>Automotive showroom</strong><span>01</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/automotive.webp" data-gallery-title="Automotive services" aria-label="Enlarge Automotive services"><img src="assets/automotive.webp" alt="Automotive services" loading="lazy"></button><figcaption><strong>Automotive services</strong><span>02</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/truck.webp" data-gallery-title="Commercial transport" aria-label="Enlarge Commercial transport"><img src="assets/truck.webp" alt="Commercial transport" loading="lazy"></button><figcaption><strong>Commercial transport</strong><span>03</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/social-profile.webp" data-gallery-title="Digital brand identity" aria-label="Enlarge Digital brand identity"><img src="assets/social-profile.webp" alt="Digital brand identity" loading="lazy"></button><figcaption><strong>Digital brand identity</strong><span>04</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/stationery.webp" data-gallery-title="Corporate stationery" aria-label="Enlarge Corporate stationery"><img src="assets/stationery.webp" alt="Corporate stationery" loading="lazy"></button><figcaption><strong>Corporate stationery</strong><span>05</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/usb-accessories.webp" data-gallery-title="Branded accessories" aria-label="Enlarge Branded accessories"><img src="assets/usb-accessories.webp" alt="Branded accessories" loading="lazy"></button><figcaption><strong>Branded accessories</strong><span>06</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/port.webp" data-gallery-title="Distribution and logistics" aria-label="Enlarge Distribution and logistics"><img src="assets/port.webp" alt="Distribution and logistics" loading="lazy"></button><figcaption><strong>Distribution and logistics</strong><span>07</span></figcaption></figure><figure><button class="gallery-image" type="button" data-gallery-image="assets/pattern.webp" data-gallery-title="Brand patterns" aria-label="Enlarge Brand patterns"><img src="assets/pattern.webp" alt="Brand patterns" loading="lazy"></button><figcaption><strong>Brand patterns</strong><span>08</span></figcaption></figure>
+</div></div></section>
+<section class="panel standalone downloads-page" id="downloads" data-section data-title="Downloads and original brand manual PDF" data-top-group="downloads">
+<div class="download-banner"><div class="page-inner"><span class="hero-kicker">ROOTS THREE® / BRAND RESOURCES</span><h1>Downloads.</h1><p>Everything you need to work with the Roots Three identity.</p></div></div><div class="page-inner download-inner">
+<h2>Brand assets.</h2><p class="intro">Choose a file to download the available artwork directly.</p>
+<div class="download-grid"><a class="download-card" href="assets/logo-light.svg" download><div class="download-preview light-logo"><img src="assets/logo-light.svg" alt="" loading="lazy"></div><div class="download-label"><div><strong>Dark logotype</strong><small>SVG file</small></div><span aria-hidden="true">↓</span></div></a><a class="download-card" href="assets/logo-dark.svg" download><div class="download-preview dark-logo"><img src="assets/logo-dark.svg" alt="" loading="lazy"></div><div class="download-label"><div><strong>White logotype</strong><small>SVG file</small></div><span aria-hidden="true">↓</span></div></a><a class="download-card" href="assets/social-campaigns.webp" download><div class="download-preview "><img src="assets/social-campaigns.webp" alt="" loading="lazy"></div><div class="download-label"><div><strong>Campaign artwork</strong><small>WEBP file</small></div><span aria-hidden="true">↓</span></div></a><a class="download-card" href="assets/social-profile.webp" download><div class="download-preview "><img src="assets/social-profile.webp" alt="" loading="lazy"></div><div class="download-label"><div><strong>Digital identity</strong><small>WEBP file</small></div><span aria-hidden="true">↓</span></div></a><a class="download-card" href="assets/stationery.webp" download><div class="download-preview "><img src="assets/stationery.webp" alt="" loading="lazy"></div><div class="download-label"><div><strong>Stationery</strong><small>WEBP file</small></div><span aria-hidden="true">↓</span></div></a><a class="download-card" href="assets/usb-accessories.webp" download><div class="download-preview "><img src="assets/usb-accessories.webp" alt="" loading="lazy"></div><div class="download-label"><div><strong>Accessories</strong><small>WEBP file</small></div><span aria-hidden="true">↓</span></div></a></div>
+
+<div class="manual-box"><h2>Brand manual 2026.</h2><p id="pdf-status" class="status" role="status">Checking the original PDF…</p><div class="action-row"><a id="pdf-open" class="action primary" target="_blank" rel="noopener" hidden>Open PDF ↗</a><a id="pdf-download" class="action" download="roots-three-brand-manual.pdf" hidden>Download PDF ↓</a><button id="pdf-toggle" type="button" class="action" aria-expanded="false" aria-controls="pdf-viewer" hidden>View PDF here</button></div><label for="local-pdf">Choose a local copy of the manual</label><br><input class="local-file" id="local-pdf" type="file" accept="application/pdf,.pdf"><iframe id="pdf-viewer" class="viewer" title="Roots Three original brand manual" hidden></iframe><p class="status">If your device does not support embedded PDFs, use Open PDF.</p></div></div>
 </section>
 <footer class="footer"><span>© 2026 Roots Three · Brand Guidelines</span><a href="corporate.html">Corporate website ↗</a></footer>
 </main>
 </div>
+<dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-caption"><button type="button" class="gallery-close" aria-label="Close image">×</button><img id="gallery-full-image" alt=""><p id="gallery-caption"></p></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <script>
 (() => {
@@ -161,11 +247,25 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
   let toastTimer;
   const closeMenu = () => { sidebar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
   const closeSearch = () => { results.hidden = true; };
+  let activeTransition;
+  let routeVersion = 0;
   function showSection(scroll = true) {
     const id = location.hash.slice(1);
     if (id === 'content') return;
     const current = panels.find(panel => panel.id === id) || panels[0];
-    panels.forEach(panel => { panel.hidden = panel !== current; });
+    const version = ++routeVersion;
+    const hero = document.getElementById('portal-hero');
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const apply = (fallback = false) => {
+    if (version !== routeVersion) return;
+    panels.forEach(panel => { panel.hidden = panel !== current; panel.classList.remove('route-enter'); });
+    hero.classList.remove('route-enter');
+    document.body.classList.toggle('standalone-active',current.classList.contains('standalone'));
+    if (fallback && scroll && !reduceMotion) {
+      current.getBoundingClientRect();
+      current.classList.add('route-enter');
+      if (current.id === 'manual') hero.classList.add('route-enter');
+    }
     document.getElementById('portal-hero').hidden = current.id !== 'manual';
     document.body.classList.toggle('essence-active', current.id === 'brand');
     sideLinks.forEach(link => { if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current'); });
@@ -174,12 +274,22 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
     closeMenu(); closeSearch(); input.value = '';
     if (current.id === 'downloads') checkPdf();
     if (scroll) window.scrollTo({top:0,behavior:'instant'});
+    };
+    activeTransition?.skipTransition();
+    if (scroll && !reduceMotion && typeof document.startViewTransition === 'function') {
+      activeTransition = document.startViewTransition(() => apply());
+      activeTransition.finished.catch(() => {});
+    } else apply(true);
   }
   menu.addEventListener('click', () => { const open = sidebar.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
   window.addEventListener('hashchange', () => showSection());
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#"]');
-    if (link && link.hash === location.hash) showSection();
+    if (link && panels.some(panel => '#' + panel.id === link.hash) && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) {
+      event.preventDefault();
+      if (link.hash !== location.hash) history.pushState(null,'',link.hash);
+      showSection();
+    }
     if (!event.target.closest('.search')) closeSearch();
     if (!event.target.closest('#sidebar,.menu')) closeMenu();
   });
@@ -223,6 +333,17 @@ main{min-width:0;padding:0 var(--gutter) 70px}.panel{max-width:1500px;margin:0 a
   }
   pdfToggle.addEventListener('click', () => { const open = viewer.hidden; viewer.hidden = !open; if (open && !viewer.getAttribute('src')) viewer.src = pdfUrl + '#view=FitH'; pdfToggle.setAttribute('aria-expanded',String(open)); pdfToggle.textContent = open ? 'Hide PDF' : 'View PDF here'; });
   document.getElementById('local-pdf').addEventListener('change', event => { const file = event.target.files[0]; if (!file) return; if (file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)) { pdfStatus.textContent = 'Please choose a PDF file.'; return; } if (localUrl) URL.revokeObjectURL(localUrl); localUrl = URL.createObjectURL(file); setPdf(localUrl); });
+  const galleryDialog = document.getElementById('gallery-dialog');
+  const galleryFull = document.getElementById('gallery-full-image');
+  const galleryCaption = document.getElementById('gallery-caption');
+  document.querySelectorAll('[data-gallery-image]').forEach(button => button.addEventListener('click', () => {
+    galleryFull.src = button.dataset.galleryImage;
+    galleryFull.alt = button.dataset.galleryTitle;
+    galleryCaption.textContent = button.dataset.galleryTitle;
+    galleryDialog.showModal();
+  }));
+  galleryDialog.querySelector('.gallery-close').addEventListener('click', () => galleryDialog.close());
+  galleryDialog.addEventListener('click', event => { if (event.target === galleryDialog) galleryDialog.close(); });
   showSection(false);
   if (location.hash && !panels.some(panel => '#' + panel.id === location.hash) && location.hash !== '#content') { history.replaceState(null, '', location.pathname + location.search); window.scrollTo(0,0); }
 })();
