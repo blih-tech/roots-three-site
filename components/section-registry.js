@@ -1,0 +1,13 @@
+import BrandSection from "./sections/brand";
+import ManualSection from "./sections/manual";
+import FrameworkSection from "./sections/framework";
+import LogoSection from "./sections/logo";
+import ColorSection from "./sections/color";
+import TypographySection from "./sections/typography";
+import VisualApplicationSection from "./sections/visual-application";
+import StationerySection from "./sections/stationery";
+import PatternsSection from "./sections/patterns";
+import MediaKitSection from "./sections/media-kit";
+import GallerySection from "./sections/gallery";
+import DownloadsSection from "./sections/downloads";
+export const sections={"brand":BrandSection,"manual":ManualSection,"framework":FrameworkSection,"logo":LogoSection,"color":ColorSection,"typography":TypographySection,"visual-application":VisualApplicationSection,"stationery":StationerySection,"patterns":PatternsSection,"media-kit":MediaKitSection,"gallery":GallerySection,"downloads":DownloadsSection};
