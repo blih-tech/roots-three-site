@@ -1,0 +1,12 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "redirects": [
+    {
+      "source": "/brand-guidelines.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

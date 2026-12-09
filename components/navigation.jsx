@@ -1,0 +1,14 @@
+"use client";
+import Link from "next/link";
+export function TopNavigation({group,onNavigate}){return (<nav className="top-nav" aria-label="Brand portal">
+<Link href="/" aria-current={group === "guideline" ? "page" : undefined} onClick={onNavigate}>Guideline</Link><Link href="/framework" aria-current={group === "framework" ? "page" : undefined} onClick={onNavigate}>Brand framework</Link><Link href="/media-kit" aria-current={group === "media-kit" ? "page" : undefined} onClick={onNavigate}>Media Kit</Link><Link href="/gallery" aria-current={group === "gallery" ? "page" : undefined} onClick={onNavigate}>Gallery</Link><Link href="/downloads" aria-current={group === "downloads" ? "page" : undefined} onClick={onNavigate}>Downloads</Link>
+</nav>);}
+export function SidebarNavigation({active,onNavigate}){return (<nav className="side-nav" aria-label="Guideline sections">
+<Link href="/brand" aria-current={active === "brand" ? "page" : undefined} onClick={onNavigate}><span className="side-icon word" aria-hidden="true">R3®</span>Brand</Link>
+<Link href="/logo" aria-current={active === "logo" ? "page" : undefined} onClick={onNavigate}><span className="side-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 6h22v20H5zM11 11h10v10H11z" /><path stroke="#ff5917" d="M5 6 11 11m16-5-6 5M5 26l6-5m16 5-6-5" /></svg></span>Logo</Link>
+<Link href="/color" aria-current={active === "color" ? "page" : undefined} onClick={onNavigate}><span className="side-icon palette" aria-hidden="true"></span>Color</Link>
+<Link href="/typography" aria-current={active === "typography" ? "page" : undefined} onClick={onNavigate}><span className="side-icon type" aria-hidden="true">T</span>Typography</Link>
+<Link href="/visual-application" aria-current={active === "visual-application" ? "page" : undefined} onClick={onNavigate}><span className="side-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path fill="white" d="M3 13 9 2l6 11zM18 18h11v11H18z" /><circle cx="9" cy="24" r="6" fill="#ff5917" /><path stroke="#ff5917" fill="none" strokeWidth="2" d="M18 12 29 2m-10 0h10v10" /></svg></span>Visual Application</Link>
+<Link href="/stationery" aria-current={active === "stationery" ? "page" : undefined} onClick={onNavigate}><span className="side-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="6" width="26" height="20" rx="3" /><path d="M7 12h8m-8 4h16m-16 4h11" stroke="#ff895d" /></svg></span>Stationery</Link>
+<Link href="/patterns" aria-current={active === "patterns" ? "page" : undefined} onClick={onNavigate}><span className="side-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="16" cy="16" r="14" /><circle cx="16" cy="16" r="9" /><circle cx="16" cy="16" r="4" stroke="#ff5917" /></svg></span>Patterns &amp; Imagery</Link>
+</nav>);}
