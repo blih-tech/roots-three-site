@@ -63,12 +63,12 @@ export default function GallerySection() {
         <button
           className="gallery-image"
           type="button"
-          data-gallery-image="/assets/Social Media Posts.png"
+          data-gallery-image="/assets/Reception Signage Mockup 01.png"
           data-gallery-title="Roots Three automotive and mobility campaigns"
           aria-label="Enlarge automotive and mobility campaign artwork"
         >
           <Image
-            src="/assets/Social Media Posts.png"
+            src="/assets/Reception Signage Mockup 01.png"
             alt="Roots Three automotive, electric charging and tyre campaign artwork"
             width={1920}
             height={1080}
