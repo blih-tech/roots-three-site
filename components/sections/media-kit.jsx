@@ -1,4 +1,5 @@
-import Link from "next/link";
+import Image from "next/image";
+
 export default function MediaKitSection() {
   return (
     <section className="panel standalone media-page" id="media-kit">
@@ -34,12 +35,16 @@ export default function MediaKitSection() {
             </div>
           </div>
           <div className="media-portrait">
-            <img
+            <Image
               src="/assets/Luxury Cars at Sunset Dealership (1).png"
               alt="Vehicles outside a modern automotive showroom"
-              loading="lazy"
+              fill
+              style={{ objectFit: "cover" }}
+              sizes="(max-width: 680px) 100vw, 50vw"
+              quality={85}
             />
             <div>
+              {/* SVGs skip optimisation — use plain img */}
               <img src="/assets/logo-dark.svg" alt="Roots Three" />
               <strong>
                 Global strength.
@@ -109,58 +114,46 @@ export default function MediaKitSection() {
           </p>
         </div>
         <div className="asset-grid">
-          <figure className="artwork">
-            <img
-              src="/assets/Social Media Posts.png"
-              alt="Campaign concepts"
-              loading="lazy"
-            />
-            <figcaption>
-              <strong>Campaigns</strong>
-              <a href="/assets/Social Media Posts.png" download>
-                WEBP ↓
-              </a>
-            </figcaption>
-          </figure>
-          <figure className="artwork">
-            <img
-              src="/assets/Artboard 1.png"
-              alt="Social profile concept"
-              loading="lazy"
-            />
-            <figcaption>
-              <strong>Social identity</strong>
-              <a href="/assets/Artboard 1.png" download>
-                WEBP ↓
-              </a>
-            </figcaption>
-          </figure>
-          <figure className="artwork">
-            <img
-              src="/assets/Folder Mockup.png"
-              alt="Stationery concept"
-              loading="lazy"
-            />
-            <figcaption>
-              <strong>Stationery</strong>
-              <a href="/assets/Folder Mockup.png" download>
-                WEBP ↓
-              </a>
-            </figcaption>
-          </figure>
-          <figure className="artwork">
-            <img
-              src="/assets/USB Drive.png"
-              alt="Accessory design concept"
-              loading="lazy"
-            />
-            <figcaption>
-              <strong>Accessories</strong>
-              <a href="/assets/USB Drive.png" download>
-                WEBP ↓
-              </a>
-            </figcaption>
-          </figure>
+          {[
+            {
+              src: "/assets/Social Media Posts.png",
+              label: "Campaigns",
+              alt: "Campaign concepts",
+            },
+            {
+              src: "/assets/Artboard 1.png",
+              label: "Social identity",
+              alt: "Social profile concept",
+            },
+            {
+              src: "/assets/Folder Mockup.png",
+              label: "Stationery",
+              alt: "Stationery concept",
+            },
+            {
+              src: "/assets/USB Drive.png",
+              label: "Accessories",
+              alt: "Accessory design concept",
+            },
+          ].map(({ src, label, alt }) => (
+            <figure key={src} className="artwork">
+              <Image
+                src={src}
+                alt={alt}
+                width={800}
+                height={500}
+                style={{ width: "100%", height: "auto" }}
+                sizes="(max-width: 680px) 100vw, (max-width: 950px) 50vw, 40vw"
+                quality={85}
+              />
+              <figcaption>
+                <strong>{label}</strong>
+                <a href={src} download>
+                  PNG ↓
+                </a>
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

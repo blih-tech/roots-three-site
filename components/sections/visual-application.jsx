@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+
 export default function VisualApplicationSection() {
   return (
     <section className="panel" id="visual-application">
@@ -12,10 +14,14 @@ export default function VisualApplicationSection() {
       </div>
       <div className="media-stack">
         <figure className="artwork">
-          <img
+          <Image
             src="/assets/Social Media Posts.png"
             alt="Roots Three automotive, electric charging and tyre advertising concepts"
-            loading="lazy"
+            width={1600}
+            height={900}
+            style={{ width: "100%", height: "auto" }}
+            sizes="(max-width: 680px) 100vw, (max-width: 1250px) calc(100vw - 215px), calc(100vw - 350px)"
+            quality={85}
           />
           <figcaption>
             <strong>Automotive &amp; mobility campaigns</strong>
@@ -23,10 +29,14 @@ export default function VisualApplicationSection() {
           </figcaption>
         </figure>
         <figure className="artwork">
-          <img
+          <Image
             src="/assets/Artboard 1.png"
             alt="Roots Three digital and social media profile design"
-            loading="lazy"
+            width={1600}
+            height={900}
+            style={{ width: "100%", height: "auto" }}
+            sizes="(max-width: 680px) 100vw, (max-width: 1250px) calc(100vw - 215px), calc(100vw - 350px)"
+            quality={85}
           />
           <figcaption>
             <strong>Digital brand presence</strong>
@@ -34,10 +44,14 @@ export default function VisualApplicationSection() {
           </figcaption>
         </figure>
         <figure className="artwork">
-          <img
+          <Image
             src="/assets/Luxury Cars at Sunset Dealership (1).png"
             alt="Automotive showroom and vehicles"
-            loading="lazy"
+            width={1600}
+            height={900}
+            style={{ width: "100%", height: "auto" }}
+            sizes="(max-width: 680px) 100vw, (max-width: 1250px) calc(100vw - 215px), calc(100vw - 350px)"
+            quality={85}
           />
           <figcaption>
             <strong>Automotive imagery</strong>
@@ -45,10 +59,14 @@ export default function VisualApplicationSection() {
           </figcaption>
         </figure>
         <figure className="artwork">
-          <img
+          <Image
             src="/assets/Golden Hour at the Container Port.png"
             alt="Commercial transport and logistics imagery"
-            loading="lazy"
+            width={1600}
+            height={900}
+            style={{ width: "100%", height: "auto" }}
+            sizes="(max-width: 680px) 100vw, (max-width: 1250px) calc(100vw - 215px), calc(100vw - 350px)"
+            quality={85}
           />
           <figcaption>
             <strong>Transport and logistics</strong>
@@ -56,10 +74,14 @@ export default function VisualApplicationSection() {
           </figcaption>
         </figure>
         <figure className="artwork">
-          <img
+          <Image
             src="/assets/Folder Mockup.png"
             alt="Roots Three corporate stationery and presentation materials"
-            loading="lazy"
+            width={1600}
+            height={900}
+            style={{ width: "100%", height: "auto" }}
+            sizes="(max-width: 680px) 100vw, (max-width: 1250px) calc(100vw - 215px), calc(100vw - 350px)"
+            quality={85}
           />
           <figcaption>
             <strong>Corporate touchpoints</strong>

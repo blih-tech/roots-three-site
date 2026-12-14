@@ -1,4 +1,8 @@
 import Link from "next/link";
+import Image from "next/image";
+
+const SIZES =
+  "(max-width: 680px) calc(50vw - 20px), (max-width: 950px) calc(50vw - 30px), 320px";
 
 const stationeryItems = [
   {
@@ -86,6 +90,48 @@ const accessoryItems = [
   },
 ];
 
+const idItems = [
+  {
+    src: "/assets/ID Badge Mockup 1.png",
+    alt: "Roots Three employee ID badge",
+    label: "Employee ID badge",
+  },
+  {
+    src: "/assets/Stationary Mockup_bluepng.png",
+    alt: "Roots Three stationery blue variant",
+    label: "Stationery — blue variant",
+  },
+];
+
+function AssetGrid({ items }) {
+  return (
+    <div
+      className="asset-grid"
+      style={{
+        gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
+        gap: "18px",
+      }}
+    >
+      {items.map(({ src, alt, label }) => (
+        <figure key={src} className="artwork">
+          <Image
+            src={src}
+            alt={alt}
+            width={800}
+            height={600}
+            style={{ width: "100%", height: "auto" }}
+            sizes={SIZES}
+            quality={85}
+          />
+          <figcaption>
+            <strong>{label}</strong>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 export default function StationerySection() {
   return (
     <section className="panel" id="stationery">
@@ -106,22 +152,7 @@ export default function StationerySection() {
           typographic hierarchy defined in the brand manual.
         </p>
       </div>
-      <div
-        className="asset-grid"
-        style={{
-          gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
-          gap: "18px",
-        }}
-      >
-        {stationeryItems.map(({ src, alt, label }) => (
-          <figure key={src} className="artwork">
-            <img src={src} alt={alt} loading="lazy" />
-            <figcaption>
-              <strong>{label}</strong>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
+      <AssetGrid items={stationeryItems} />
 
       <div className="section-copy">
         <h2>Branded accessories.</h2>
@@ -131,22 +162,7 @@ export default function StationerySection() {
           pattern system.
         </p>
       </div>
-      <div
-        className="asset-grid"
-        style={{
-          gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
-          gap: "18px",
-        }}
-      >
-        {accessoryItems.map(({ src, alt, label }) => (
-          <figure key={src} className="artwork">
-            <img src={src} alt={alt} loading="lazy" />
-            <figcaption>
-              <strong>{label}</strong>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
+      <AssetGrid items={accessoryItems} />
 
       <div className="section-copy">
         <h2>Employee identification.</h2>
@@ -156,34 +172,7 @@ export default function StationerySection() {
           navy header and footer, and a navy reverse with the circular pattern.
         </p>
       </div>
-      <div
-        className="asset-grid"
-        style={{
-          gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))",
-          gap: "18px",
-        }}
-      >
-        <figure className="artwork">
-          <img
-            src="/assets/ID Badge Mockup 1.png"
-            alt="Roots Three employee ID badge"
-            loading="lazy"
-          />
-          <figcaption>
-            <strong>Employee ID badge</strong>
-          </figcaption>
-        </figure>
-        <figure className="artwork">
-          <img
-            src="/assets/Stationary Mockup_bluepng.png"
-            alt="Roots Three stationery blue variant"
-            loading="lazy"
-          />
-          <figcaption>
-            <strong>Stationery — blue variant</strong>
-          </figcaption>
-        </figure>
-      </div>
+      <AssetGrid items={idItems} />
     </section>
   );
 }
