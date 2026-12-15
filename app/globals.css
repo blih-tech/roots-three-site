@@ -1316,6 +1316,20 @@ figcaption strong {
 .download-inner .manual-box {
   margin: 0;
 }
+.download-category {
+  margin-bottom: 56px;
+}
+.download-category-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.download-category-head h2 {
+  margin: 0;
+}
 @keyframes portal-enter {
   from {
     opacity: 0.78;

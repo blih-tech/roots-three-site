@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 
 const logos = [
@@ -26,22 +25,7 @@ const logos = [
     href: "/assets/logo-dark.svg",
     ext: "SVG",
   },
-  {
-    tile: "logo-tile",
-    content: (
-      <Image
-        src="/assets/R3 Logo_Short Form_White BG.png"
-        alt="Roots Three R3 icon logo — white background"
-        fill
-        style={{ objectFit: "contain" }}
-        sizes="(max-width: 680px) 100vw, 260px"
-        quality={85}
-      />
-    ),
-    label: "Icon logo",
-    href: "/assets/R3 Logo_Short Form_White BG.png",
-    ext: "PNG",
-  },
+
   {
     tile: "logo-tile",
     content: (
@@ -72,6 +56,22 @@ const logos = [
     ),
     label: "Red-orange background",
     href: "/assets/R3 red.png",
+    ext: "PNG",
+  },
+  {
+    tile: "logo-tile",
+    content: (
+      <Image
+        src="/assets/R3 Logo_Short Form_White BG.png"
+        alt="Roots Three R3 icon logo — white background"
+        fill
+        style={{ objectFit: "contain" }}
+        sizes="(max-width: 680px) 100vw, 260px"
+        quality={85}
+      />
+    ),
+    label: "Icon logo",
+    href: "/assets/R3 Logo_Short Form_White BG.png",
     ext: "PNG",
   },
 ];
