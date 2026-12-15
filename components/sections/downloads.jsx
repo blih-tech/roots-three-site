@@ -115,7 +115,7 @@ const categories = [
     id: "patterns",
     label: "Patterns",
     description: "Primary and secondary brand pattern assets.",
-    preview: "/assets/Patterns/primary pattern.png",
+    preview: "/assets/Patterns/Roots Three Secondary Pattern Asset.jpg",
     zipName: "Roots-Three-Patterns.zip",
     files: [
       {
