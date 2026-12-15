@@ -1330,6 +1330,63 @@ figcaption strong {
 .download-category-head h2 {
   margin: 0;
 }
+.dl-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+.dl-category-card {
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.dl-category-card:hover {
+  box-shadow: 0 12px 32px #060b3914;
+  transform: translateY(-3px);
+}
+.dl-category-preview {
+  position: relative;
+  height: clamp(160px, 18vw, 260px);
+  background: var(--neutral);
+}
+.dl-category-body {
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  flex: 1;
+}
+.dl-category-body h2 {
+  font-size: clamp(18px, 1.6vw, 26px);
+  margin: 0 0 8px;
+}
+.dl-category-body p {
+  color: #585d63;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+.dl-file-count {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a9360f;
+}
+@media (max-width: 680px) {
+  .dl-category-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
 @keyframes portal-enter {
   from {
     opacity: 0.78;

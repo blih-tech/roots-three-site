@@ -14,11 +14,6 @@ const corporate = [
   {
     label: "Letterhead",
     images: [
-      { src: "/assets/Stationary Mockup_3.png", alt: "Roots Three letterhead" },
-      {
-        src: "/assets/Glossy_A4_Paper_Mockup_6.png",
-        alt: "Roots Three A4 letterhead",
-      },
       {
         src: "/assets/Stationary Mockup_2.png",
         alt: "Roots Three stationery set",
@@ -68,10 +63,14 @@ const marketing = [
         src: "/assets/Artboard 1.png",
         alt: "Roots Three social media profile design",
       },
+      {
+        src: "/assets/Glossy_A4_Paper_Mockup_6.png",
+        alt: "Roots Three A4 letterhead",
+      },
     ],
   },
   {
-    label: "Poster designs",
+    label: "Backdrop wall",
     images: [
       {
         src: "/assets/Backdrop banner new blue.png",
@@ -145,6 +144,12 @@ const accessories = [
     label: "Gear suit",
     images: [
       { src: "/assets/Gear suit.png", alt: "Roots Three branded gear suit" },
+    ],
+  },
+  {
+    label: "NFC card",
+    images: [
+      { src: "/assets/Stationary Mockup_3.png", alt: "Roots Three letterhead" },
     ],
   },
 ];

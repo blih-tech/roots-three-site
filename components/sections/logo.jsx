@@ -30,49 +30,51 @@ const logos = [
     tile: "logo-tile",
     content: (
       <Image
-        src="/assets/R3 orange.png"
+        src="/assets/Asset 212.svg"
         alt="Roots Three wordmark — orange background"
-        fill
-        style={{ objectFit: "contain" }}
-        sizes="(max-width: 680px) 100vw, 260px"
+        width={340}
+        height={40}
+        style={{ width: "min(80%, 340px)", height: "auto" }}
         quality={85}
       />
     ),
     label: "Orange background",
-    href: "/assets/R3 orange.png",
-    ext: "PNG",
+    href: "/assets/Asset 212.svg",
+    ext: "SVG",
+    bg: "#ff5917",
   },
   {
     tile: "logo-tile",
     content: (
       <Image
-        src="/assets/R3 red.png"
+        src="/assets/Asset 222.svg"
         alt="Roots Three wordmark — red-orange background"
-        fill
-        style={{ objectFit: "contain" }}
-        sizes="(max-width: 680px) 100vw, 260px"
+        width={340}
+        height={40}
+        style={{ width: "min(80%, 340px)", height: "auto" }}
         quality={85}
       />
     ),
     label: "Red-orange background",
-    href: "/assets/R3 red.png",
-    ext: "PNG",
+    href: "/assets/Asset 222.svg",
+    ext: "SVG",
+    bg: "#ff2a06",
   },
   {
     tile: "logo-tile",
     content: (
       <Image
-        src="/assets/R3 Logo_Short Form_White BG.png"
-        alt="Roots Three R3 icon logo — white background"
-        fill
-        style={{ objectFit: "contain" }}
-        sizes="(max-width: 680px) 100vw, 260px"
+        src="/assets/Asset 232.svg"
+        alt="Roots Three R3 icon logo"
+        width={340}
+        height={118}
+        style={{ width: "min(80%, 340px)", height: "auto" }}
         quality={85}
       />
     ),
     label: "Icon logo",
-    href: "/assets/R3 Logo_Short Form_White BG.png",
-    ext: "PNG",
+    href: "/assets/Asset 232.svg",
+    ext: "SVG",
   },
 ];
 
@@ -90,9 +92,9 @@ export default function LogoSection() {
       </div>
 
       <div className="logo-grid">
-        {logos.map(({ tile, content, label, href, ext }) => (
+        {logos.map(({ tile, content, label, href, ext, bg }) => (
           <figure key={href}>
-            <div className={tile} style={{ position: "relative" }}>
+            <div className={tile} style={bg ? { background: bg } : undefined}>
               {content}
             </div>
             <figcaption>
