@@ -105,6 +105,61 @@ export default function MediaKitSection() {
               </a>
             </figcaption>
           </figure>
+
+          <figure>
+            <div className="logo-tile" style={{ position: "relative" }}>
+              <Image
+                src="/assets/R3 orange.png"
+                alt="Roots Three wordmark — orange background"
+                fill
+                style={{ objectFit: "contain" }}
+                sizes="260px"
+                quality={85}
+              />
+            </div>
+            <figcaption>
+              <strong>Orange background</strong>
+              <a href="/assets/R3 orange.png" download>
+                PNG ↓
+              </a>
+            </figcaption>
+          </figure>
+          <figure>
+            <div className="logo-tile" style={{ position: "relative" }}>
+              <Image
+                src="/assets/R3 red.png"
+                alt="Roots Three wordmark — red-orange background"
+                fill
+                style={{ objectFit: "contain" }}
+                sizes="260px"
+                quality={85}
+              />
+            </div>
+            <figcaption>
+              <strong>Red-orange background</strong>
+              <a href="/assets/R3 red.png" download>
+                PNG ↓
+              </a>
+            </figcaption>
+          </figure>
+          <figure>
+            <div className="logo-tile" style={{ position: "relative" }}>
+              <Image
+                src="/assets/R3 Logo_Short Form_White BG.png"
+                alt="Roots Three R3 icon logo — white background"
+                fill
+                style={{ objectFit: "contain" }}
+                sizes="260px"
+                quality={85}
+              />
+            </div>
+            <figcaption>
+              <strong>Icon logo</strong>
+              <a href="/assets/R3 Logo_Short Form_White BG.png" download>
+                PNG ↓
+              </a>
+            </figcaption>
+          </figure>
         </div>
         <div className="section-copy">
           <h2>Visual references.</h2>
